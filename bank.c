@@ -91,7 +91,7 @@ int main()
         default:
             printf("Please enter a valid choice");
         }
-        printf("do you want to continue? press y for yes:");
+        printf("\ndo you want to continue? press y for yes:");
         scanf(" %c", &choice);
 
     } while (choice == 'y' || choice == 'Y');
